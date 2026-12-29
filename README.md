@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Calmora
 
-## Getting Started
+![Calmora — Mental Well-Being Platform](./public/calmora-cover.webp)
 
-First, run the development server:
+Calmora adalah aplikasi web platform kesehatan mental yang dirancang dengan nuansa pastel blush & berry yang tenang dan ramah. Proyek ini dibangun ulang dari desain **Calmora** di FigCraft ke dalam Next.js App Router menggunakan data dummy interaktif.
+
+## Fitur & Halaman
+
+- **`/` — Landing Page**: Hero section, 12 spesialisasi terapis, artikel pilihan (*Curated & Brewed Over Coffee!*), 5 kuis unggulan, dan CTA.
+- **`/council` — Professional Advisory Council**: Daftar psikolog & konselor (`Dr. Adul Hamid`, `Dr. Najwan Raka Andeeka`) dengan modal booking sesi dummy.
+- **`/quiz` — Quizzes Listing**: Grid 10 kuis refleksi kesehatan mental.
+- **`/quiz/[slug]` — Interactive Quiz & Result Modal**: 10 pertanyaan pilihan ganda radio pill dengan perhitungan skor dinamis (`/40`), input email pengiriman hasil, dan tombol ulangi kuis.
+- **`/chatbot` — Calm.ai**: Asisten virtual kesehatan mental dengan prompt pill, 3 chip saran cepat, dan balasan dummy interaktif.
+- **`/articles` — Articles**: Kumpulan artikel kesehatan mental lengkap dengan modal pembaca artikel.
+- **`/mood-tracker` — Mood Tracker**: Pencatatan suasana hati harian dengan riwayat dummy interaktif.
+- **`/sign-in` & `/sign-up` — Auth**: Halaman masuk & daftar bergaya split card dengan toggle password dan penyimpanan akun dummy di `localStorage`.
+- **`/profile` — Account Information**: Profil pengguna (`General Information`, `Security` dengan toggle lihat password, dan `Log out`).
+
+## Tech Stack
+
+- **Next.js 16.5.3** (App Router, Turbopack, Cache Components)
+- **React 19.3.1**
+- **TypeScript 5**
+- **Tailwind CSS v4**
+- **Google Fonts**: Poppins & Quicksand
+
+## Menjalankan Secara Lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build Produksi & Lint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> Catatan: Seluruh data pada aplikasi ini (psikolog, artikel, balasan Calm.ai, akun, booking sesi, dan pengiriman hasil kuis) bersifat **dummy / simulasi frontend**.
